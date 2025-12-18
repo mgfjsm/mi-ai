@@ -1,0 +1,68 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic-settings==2.1.0
+
+# AI/LLM
+langchain==0.1.0
+langchain-community==0.0.13
+langchain-openai==0.0.5
+scikit-learn==1.3.2
+
+# Speech Recognition & TTS
+vosk==0.3.45
+pyttsx3==2.90
+gtts==2.4.0
+pyaudio==0.2.13
+SpeechRecognition==3.10.1
+
+# Language Detection
+langdetect==1.0.9
+textblob==0.17.1
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.13.1
+
+# Desktop UI
+PyQt6==6.6.1
+
+# System & Automation
+pyautogui==0.9.53
+psutil==5.9.6
+pynput==1.7.6
+python-dotenv==1.0.0
+
+# Security & Encryption
+cryptography==41.0.7
+python-jose==3.3.0
+passlib==1.7.4
+bcrypt==4.1.1
+
+# Utilities
+requests==2.31.0
+aiofiles==23.2.1
+python-multipart==0.0.6
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Logging & Monitoring
+loguru==0.7.2
+python-json-logger==2.0.7
+
+# Development
+black==23.12.0
+flake8==6.1.0
+mypy==1.7.1
+pylint==3.0.3
+
+# Optional: Machine Learning (install if GPU available)
+# torch==2.8.0
+# tensorflow==2.20.0
+
+# Optional: PostgreSQL support (install only if needed)
+# psycopg2-binary==2.9.9
+# To use PostgreSQL, install with: pip install psycopg2-binary
